@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="gigs.html">Gigs</a></li>
+                    <li><a href="homepage.html"><img src="logo.jpg" alt="Band Logo" class="logo"></a></li>
+                    <li><a href="our-music.html">Our Music</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+           <h1 style="text-align: center; color: #d8138c; font-family: 'Times New Roman', serif;">For the fans</h1>
+           <h2 style="text-align: center; color: #0881c8; font-family: 'Times New Roman', serif;">Wanna follow us to see the latest updates? Subscribe here!</h2>
+           <form action="subscribe" method="post" class="fan-form">
+                <label for="subscribe-email">Email:</label>
+                <input type="email" id="subscribe-email" name="email" required>
+                <input type="submit" value="Subscribe">
+            </form>
+            <div class="dividing-line"></div>
+             <h1 style="text-align: center; color: #d8138c; font-family: 'Times New Roman', serif;">For businesses interested in collaboration</h1>
+            <h2 style="text-align: center; color: #0881c8; font-family: 'Times New Roman', serif;">Wanna work with us? Fill out the form below and we'll get back to you as soon as possible!</h2>
+            <form action="collaboration" method="post" class="business-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="business-email">Email:</label>
+                <input type="email" id="business-email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <input type="submit" value="Submit">
+            </form>
+            <footer class="footer">
+                <div class="footer-left">
+                    <p>Follow us on social media here:</p>
+                    <p class="icon-row">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener"><img src="facebook.png" alt="Facebook" title="Facebook"></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="instagram.jpg" alt="Instagram" title="Instagram"></a>
+                        <a href="https://www.twitter.com/" target="_blank" rel="noopener"><img src="twitter.jpg" alt="Twitter" title="Twitter"></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener"><img src="tiktok.png" alt="TikTok" title="TikTok"></a>
+                    </p>
+                </div>
+                <p class="footer-center">&copy; 2026 Aurelius. All rights reserved.</p>
+                <div class="footer-right">
+                    <p>Stream our music here:</p>
+                    <p class="icon-row">
+                        <a href="https://www.spotify.com/" target="_blank" rel="noopener"><img src="spotify.png" alt="Spotify" title="Spotify"></a>
+                        <a href="https://www.applemusic.com/" target="_blank" rel="noopener"><img src="apple-music.jpg" alt="Apple Music" title="Apple Music"></a>
+                        <a href="https://www.soundcloud.com/" target="_blank" rel="noopener"><img src="soundcloud.jpg" alt="SoundCloud" title="SoundCloud"></a>
+                    </p>
+                </div>
+            </footer>
+        </main>
+        <style>
+            .fan-form,
+            .business-form {
+                width: min(100%, 600px);
+                margin: 20px auto 0;
+                padding: 20px;
+                background-color: #f9f9f9;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                box-sizing: border-box;
+            }
+            .fan-form label,
+            .business-form label {
+                display: block;
+                color: #d8138c;
+                font-family: 'Times New Roman', serif;
+                text-align: center;
+            }
+            .fan-form input[type="email"],
+            .business-form input[type="text"],
+            .business-form input[type="email"],
+            .business-form textarea {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 10px 12px;
+                border: 1px solid #c9d3df;
+                border-radius: 6px;
+                font-family: 'Times New Roman', serif;
+                font-size: 1rem;
+            }
+            .fan-form input[type="submit"],
+            .business-form input[type="submit"] {
+                align-self: center;
+                padding: 10px 18px;
+                font-family: 'Times New Roman', serif;
+            }
+            .business-form textarea {
+                min-height: 180px;
+            }
+        </style>
+    </body>
+</html>

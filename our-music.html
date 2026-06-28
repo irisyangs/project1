@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Our Music</title>
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="gigs.html">Gigs</a></li>
+                    <li><a href="homepage.html"><img src="logo.jpg" alt="Band Logo" class="logo"></a></li>
+                    <li><a href="our-music.html">Our Music</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1 style="text-align: center; color:#d8138c; font-family: 'Times New Roman', Times, serif;font-size: 2em;">Our Music</h1>
+            <div class="dividing-line"></div>
+            <section class="album-section" aria-labelledby="muse-title">
+                <div class="album-copy">
+                    <h3 id="muse-title">Muse</h3>
+                    <p>
+                        Our first album, <strong>Muse</strong>, captures the philosophy of our sound, blending 
+                        pop, indie, and rock influences with hooks that lodge in your brain and lyrics that make you ponder. 
+                    </p>
+                    <p>
+                        The album reflects on how creativity sparks in the most unexpected ways, and how 
+                        music touches parts of us that we didn't know existed.
+                    </p>
+                </div>
+                <div class="album-cover" aria-label="Album cover for Muse">
+                    <div class="album-cover-inner">
+                        <span class="album-label">Aurelius</span>
+                        <span class="album-name">Muse</span>
+                    </div>
+                </div>
+            </section>
+            <div class="dividing-line"></div>
+            <section class="album-section" aria-labelledby="vale-title">
+                <div class="album-copy">
+                    <h3 id="vale-title">Hits from the Vale and the Ale</h3>
+                    <p>
+                        <strong>Hits from the Vale and the Ale</strong> is our first live album, a compliation 
+                        of our covers from our gigs at local festivals, weddings, and pubs. 
+                    </p>
+                    <p>
+                        Hearing the cheers of the crowd? That's the sound of our music making the place feel alive, 
+                        and we hope you can feel that energy in this album.
+                    </p>
+                </div>
+                <div class="album-cover" aria-label="Album cover for Hits from the Vale and the Ale">
+                    <div class="album-cover-inner">
+                        <span class="album-label">Aurelius</span>
+                        <span class="album-name">Hits from the Vale and the Ale</span>
+                    </div>
+                </div>
+            </section>
+            <div class="dividing-line"></div>
+            <h1 style = "text-align: center; font-family: 'Times New Roman', Times, serif; color: #0881c8;">Listen on your favorite streaming platforms!</h1>
+            <footer class="footer">
+                <div class="footer-left">
+                    <p>Follow us on social media here:</p>
+                    <p class="icon-row">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener"><img src="facebook.png" alt="Facebook" title="Facebook"></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="instagram.jpg" alt="Instagram" title="Instagram"></a>
+                        <a href="https://www.twitter.com/" target="_blank" rel="noopener"><img src="twitter.jpg" alt="Twitter" title="Twitter"></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener"><img src="tiktok.png" alt="TikTok" title="TikTok"></a>
+                    </p>
+                </div>
+                <p class="footer-center">&copy; 2026 Aurelius. All rights reserved.</p>
+                <div class="footer-right">
+                    <p>Stream our music here:</p>
+                    <p class="icon-row">
+                        <a href="https://www.spotify.com/" target="_blank" rel="noopener"><img src="spotify.png" alt="Spotify" title="Spotify"></a>
+                        <a href="https://www.applemusic.com/" target="_blank" rel="noopener"><img src="apple-music.jpg" alt="Apple Music" title="Apple Music"></a>
+                        <a href="https://www.soundcloud.com/" target="_blank" rel="noopener"><img src="soundcloud.jpg" alt="SoundCloud" title="SoundCloud"></a>
+                    </p>
+                </div>
+            </footer>
+        </main>
+        <style>
+            .album-section {
+                display: grid;
+                grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.9fr);
+                gap: 32px;
+                align-items: center;
+                max-width: 1100px;
+                margin: 40px auto 0;
+                padding: 0 24px;
+                box-sizing: border-box;
+            }
+            .album-copy {
+                font-family: 'Times New Roman', serif;
+                color: #333;
+            }
+            .album-copy h3 {
+                margin: 0 0 16px;
+                font-size: clamp(2rem, 3vw, 3rem);
+                color: #d8138c;
+            }
+            .album-copy p {
+                margin: 0 0 14px;
+                font-size: 1.12rem;
+                line-height: 1.7;
+            }
+            .album-cover {
+                aspect-ratio: 1 / 1;
+                border-radius: 10px;
+                padding: 16px;
+                background: #eef2f6;
+                border: 1px solid #c9d3df;
+                box-sizing: border-box;
+            }
+            .album-cover-inner {
+                height: 100%;
+                border-radius: 8px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+                padding: 18px;
+                color: #1f2a37;
+                background: transparent;
+                box-sizing: border-box;
+            }
+            .album-label {
+                font-family: 'Times New Roman', serif;
+                font-size: 0.9rem;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #5b6572;
+            }
+            .album-name {
+                font-family: 'Times New Roman', serif;
+                font-size: clamp(2rem, 4vw, 3.5rem);
+                line-height: 1;
+                text-align: center;
+                color: #1f2a37;
+            }
+            @media (max-width: 768px) {
+                .album-section {
+                    grid-template-columns: 1fr;
+                    padding: 0 16px;
+                    gap: 20px;
+                }
+                .album-cover {
+                    width: 100%;
+                    max-width: 420px;
+                    margin: 0 auto;
+                }
+            }
+           </style>
+    </body>
+</html>
